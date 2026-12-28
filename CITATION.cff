@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, data or video, please cite the article."
+title: "RAISE: An Explainable, Risk-Weighted Framework for Evaluating AI-Generated Video Correction of Tirzepatide (Mounjaro) Misconceptions in Egypt"
+authors:
+  - family-names: Afify
+    given-names: Esraa A.
+    orcid: "https://orcid.org/0000-0002-9253-2674"
+    affiliation: "Faculty of Computer Studies, Arab Open University, Egypt"
+  - family-names: Elsayed
+    given-names: Mahitab
+    affiliation: "Faculty of Pharmacy, Misr International University, Egypt"
+  - family-names: Abdelhafeez
+    given-names: Norhan M.
+    affiliation: "Faculty of Pharmacy, Misr International University, Egypt"
+  - family-names: Mohamed
+    given-names: Shaimaa Fathy
+    affiliation: "Faculty of Pharmacy, Misr International University, Egypt"
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT

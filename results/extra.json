@@ -1,0 +1,410 @@
+{
+ "psy": [
+  {
+   "item": "C1",
+   "time": "pre",
+   "difficulty": 0.604,
+   "r_it": 0.151,
+   "D": 0.538
+  },
+  {
+   "item": "C2",
+   "time": "pre",
+   "difficulty": 0.864,
+   "r_it": 0.343,
+   "D": 0.383
+  },
+  {
+   "item": "C3",
+   "time": "pre",
+   "difficulty": 0.792,
+   "r_it": 0.434,
+   "D": 0.574
+  },
+  {
+   "item": "C4",
+   "time": "pre",
+   "difficulty": 0.461,
+   "r_it": 0.02,
+   "D": 0.397
+  },
+  {
+   "item": "C5",
+   "time": "pre",
+   "difficulty": 0.597,
+   "r_it": 0.219,
+   "D": 0.6
+  },
+  {
+   "item": "C6",
+   "time": "pre",
+   "difficulty": 0.526,
+   "r_it": 0.164,
+   "D": 0.518
+  },
+  {
+   "item": "C7",
+   "time": "pre",
+   "difficulty": 0.675,
+   "r_it": 0.3,
+   "D": 0.576
+  },
+  {
+   "item": "C8",
+   "time": "pre",
+   "difficulty": 0.922,
+   "r_it": 0.301,
+   "D": 0.213
+  },
+  {
+   "item": "C1",
+   "time": "post",
+   "difficulty": 0.857,
+   "r_it": 0.309,
+   "D": 0.333
+  },
+  {
+   "item": "C2",
+   "time": "post",
+   "difficulty": 0.929,
+   "r_it": 0.498,
+   "D": 0.193
+  },
+  {
+   "item": "C3",
+   "time": "post",
+   "difficulty": 0.896,
+   "r_it": 0.271,
+   "D": 0.263
+  },
+  {
+   "item": "C4",
+   "time": "post",
+   "difficulty": 0.701,
+   "r_it": 0.224,
+   "D": 0.544
+  },
+  {
+   "item": "C5",
+   "time": "post",
+   "difficulty": 0.773,
+   "r_it": 0.368,
+   "D": 0.509
+  },
+  {
+   "item": "C6",
+   "time": "post",
+   "difficulty": 0.714,
+   "r_it": 0.124,
+   "D": 0.474
+  },
+  {
+   "item": "C7",
+   "time": "post",
+   "difficulty": 0.805,
+   "r_it": 0.319,
+   "D": 0.439
+  },
+  {
+   "item": "C8",
+   "time": "post",
+   "difficulty": 0.903,
+   "r_it": 0.4,
+   "D": 0.263
+  }
+ ],
+ "trans": {
+  "C2 Use without a doctor?": [
+   [
+    0,
+    2,
+    6
+   ],
+   [
+    1,
+    1,
+    11
+   ],
+   [
+    4,
+    3,
+    126
+   ]
+  ],
+  "C3 Any age?": [
+   [
+    1,
+    1,
+    7
+   ],
+   [
+    3,
+    5,
+    15
+   ],
+   [
+    2,
+    4,
+    116
+   ]
+  ],
+  "C5 Rapid-loss ad?": [
+   [
+    5,
+    2,
+    7
+   ],
+   [
+    2,
+    18,
+    28
+   ],
+   [
+    2,
+    6,
+    84
+   ]
+  ],
+  "C6 Approved for": [
+   [
+    7,
+    1,
+    2,
+    14
+   ],
+   [
+    1,
+    19,
+    0,
+    15
+   ],
+   [
+    4,
+    0,
+    3,
+    7
+   ],
+   [
+    1,
+    5,
+    1,
+    74
+   ]
+  ],
+  "C4 Mounjaro is": [
+   [
+    7,
+    2,
+    1,
+    5,
+    0
+   ],
+   [
+    2,
+    15,
+    1,
+    27,
+    1
+   ],
+   [
+    1,
+    1,
+    3,
+    10,
+    0
+   ],
+   [
+    1,
+    2,
+    3,
+    64,
+    1
+   ],
+   [
+    2,
+    0,
+    0,
+    2,
+    3
+   ]
+  ],
+  "C8 First step": [
+   [
+    133,
+    4,
+    5,
+    0
+   ],
+   [
+    2,
+    1,
+    1,
+    0
+   ],
+   [
+    3,
+    0,
+    0,
+    3
+   ],
+   [
+    1,
+    0,
+    0,
+    1
+   ]
+  ]
+ },
+ "forest": [
+  {
+   "group": "All",
+   "n": 154,
+   "mean": 14.27,
+   "lo": 10.79,
+   "hi": 17.95,
+   "dz": 0.62
+  },
+  {
+   "group": "Female",
+   "n": 111,
+   "mean": 12.37,
+   "lo": 8.69,
+   "hi": 16.17,
+   "dz": 0.6
+  },
+  {
+   "group": "Male",
+   "n": 43,
+   "mean": 19.17,
+   "lo": 10.97,
+   "hi": 27.74,
+   "dz": 0.7
+  },
+  {
+   "group": "Age ≤25",
+   "n": 86,
+   "mean": 11.56,
+   "lo": 6.9,
+   "hi": 16.54,
+   "dz": 0.51
+  },
+  {
+   "group": "Age 26–45",
+   "n": 48,
+   "mean": 15.64,
+   "lo": 9.28,
+   "hi": 21.94,
+   "dz": 0.71
+  },
+  {
+   "group": "Age >45",
+   "n": 20,
+   "mean": 22.63,
+   "lo": 12.54,
+   "hi": 32.37,
+   "dz": 0.95
+  },
+  {
+   "group": "Heard of Mounjaro",
+   "n": 134,
+   "mean": 13.81,
+   "lo": 10.04,
+   "hi": 17.62,
+   "dz": 0.62
+  },
+  {
+   "group": "Not heard before",
+   "n": 20,
+   "mean": 17.33,
+   "lo": 5.65,
+   "hi": 29.02,
+   "dz": 0.63
+  },
+  {
+   "group": "Source: social media",
+   "n": 67,
+   "mean": 15.1,
+   "lo": 9.41,
+   "hi": 20.69,
+   "dz": 0.66
+  },
+  {
+   "group": "Source: health professional",
+   "n": 36,
+   "mean": 8.82,
+   "lo": 1.75,
+   "hi": 15.64,
+   "dz": 0.4
+  },
+  {
+   "group": "Source: other/peer",
+   "n": 51,
+   "mean": 17.02,
+   "lo": 10.66,
+   "hi": 23.23,
+   "dz": 0.74
+  }
+ ],
+ "inter": {
+  "sex": 0.2761595731125789,
+  "heard": 0.3063157121723231,
+  "age": 0.06664514059288046,
+  "source": 0.1919264110011362
+ },
+ "shap": {
+  "Base C1 adverse effects": 0.0833,
+  "Base C3 age": 0.0559,
+  "Heard of Mounjaro": 0.0359,
+  "Base no. AEs named": 0.022,
+  "Female": 0.0188,
+  "Base C5 ads": 0.0137,
+  "Source: social media": 0.0129,
+  "Base C7 social media": 0.0129,
+  "Base C2 physician": 0.0122,
+  "Base social-media trust": 0.0117
+ },
+ "sens": [
+  {
+   "analysis": "Primary analysis (AHP weights)",
+   "delta": 14.26858052779686,
+   "dz": 0.6249800093516872,
+   "p": 3.379261226368423e-13
+  },
+  {
+   "analysis": "Excluding participant aged <18 (n=153)",
+   "delta": 14.091754218677861,
+   "dz": 0.6180759671871299,
+   "p": 5.444140022027705e-13
+  },
+  {
+   "analysis": "C6 coded per US label (T2D only correct)",
+   "delta": 13.057524662479693,
+   "dz": 0.5808288655610625,
+   "p": 1.3207734925252569e-11
+  },
+  {
+   "analysis": "C7 cut-off ≤3 instead of ≤2",
+   "delta": 13.96364670607349,
+   "dz": 0.6150451669513142,
+   "p": 6.595345675257705e-13
+  },
+  {
+   "analysis": "Uncertain answers counted as safe (C2, C3, C5)",
+   "delta": 10.27455481148486,
+   "dz": 0.5567619669072664,
+   "p": 3.129776103871142e-12
+  },
+  {
+   "analysis": "Equal weights",
+   "delta": 14.204545454545455,
+   "dz": 0.7062210983198499,
+   "p": 2.0667708823335193e-13
+  },
+  {
+   "analysis": "Excluding ceiling item C8",
+   "delta": 14.792674741291817,
+   "dz": 0.6351021481195965,
+   "p": 2.38951485302546e-13
+  }
+ ]
+}

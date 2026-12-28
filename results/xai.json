@@ -1,0 +1,72 @@
+{
+ "Responder": {
+  "top": {
+   "Base C1 adverse effects": 0.0815,
+   "Base C6 indications": 0.0614,
+   "Base C4 adjunct": 0.0539,
+   "Base C5 ads": 0.0458,
+   "Base no. AEs named": 0.0389,
+   "Base C3 age": 0.0201
+  },
+  "rho": 0.9058823529411765,
+  "rho_p": 1.3635133553269886e-06,
+  "overlap": 5,
+  "base": 0.6510129870129863,
+  "additivity_err": 1.9984014443252818e-15
+ },
+ "Residual risk": {
+  "top": {
+   "Base C1 adverse effects": 0.0833,
+   "Base C3 age": 0.0559,
+   "Heard of Mounjaro": 0.0359,
+   "Base no. AEs named": 0.022,
+   "Female": 0.0188,
+   "Base C5 ads": 0.0137
+  },
+  "rho": 0.85,
+  "rho_p": 3.0522600677849776e-05,
+  "overlap": 4,
+  "base": 0.23475324675324669,
+  "additivity_err": 8.326672684688674e-16
+ },
+ "local": {
+  "idx": 48,
+  "pred": 0.7003785505609535,
+  "base": 0.23475324675324669,
+  "top": {
+   "Base C3 age": [
+    0.12012018688432566,
+    0.0
+   ],
+   "Heard of Mounjaro": [
+    0.10771488499000692,
+    0.0
+   ],
+   "Base C1 adverse effects": [
+    0.09729588033612857,
+    0.0
+   ],
+   "Base C2 physician": [
+    0.033167126337064264,
+    0.0
+   ],
+   "Female": [
+    0.02716129318159183,
+    0.0
+   ],
+   "Base no. AEs named": [
+    0.02647047518775232,
+    1.0
+   ],
+   "Base social-media trust": [
+    0.0193596746331204,
+    4.0
+   ],
+   "Base C7 social media": [
+    0.0176773976253179,
+    0.0
+   ]
+  },
+  "observed": 1
+ }
+}
